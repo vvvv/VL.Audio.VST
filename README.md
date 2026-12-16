@@ -6,12 +6,12 @@ Adds support for [VST 3](https://steinbergmedia.github.io/vst3_dev_portal/pages/
 For use with vvvv, the visual live-programming environment for .NET: http://vvvv.org
 
 ## Getting started
-- Install as [described here](https://thegraybook.vvvv.org/reference/hde/managing-nugets.html) via commandline:
-
-    `nuget install VL.Audio.VST -pre`
-
+- [Get vvvv gamma](https://vvvv.org/download/) >= 8.0
+- Open the [Help Browser](https://thegraybook.vvvv.org/reference/hde/findinghelp.html) (F1)
+- Select the "Learn" tab and search for "vst"
+- At the very bottom find the "Audio.VST" entry and click the download button
 - Install some VSTs. They will automatically show up in the nodebrowser when installed in the default location `\Program Files\Common Files\VST3\` or when found in a `\VST3` folder next to your .vl document. Adding a VST requires a restart of vvvv.
-- Usage examples and more information are included in the pack and can be found via the [Help Browser](https://thegraybook.vvvv.org/reference/hde/findinghelp.html)
+- Explore the now available help patches...
 
 ## Contributing
 - Report issues on [the vvvv forum](https://discourse.vvvv.org/c/vvvv-gamma/28)
